@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STUDYTGT - Modul SMP</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #1b1849, #1b1849);
+    color: #f7f7f7;
+}
+
+header {
+    text-align: center;
+    padding: 40px;
+    color: white;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 50px;
+}
+
+nav {
+    text-align: center;
+    padding: 10px;
+    background: rgba(0, 28, 119, 0.623);
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.container {
+    padding: 20px;
+}
+
+.section {
+    background: #051c58;
+    padding: 20px;
+    margin: 20px auto;
+    border-radius: 15px;
+    max-width: 900px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+}
+
+.card {
+    background: #062b70;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+button {
+    background: hsl(0, 0%, 0%), 86%, 11%), 59%, 44%), 48%, 41%), 48%, 41%);
+    border: none;
+    padding: 10px;
+    color: black;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ddc959;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    color: rgb(255, 255, 255);
+}
+</style>
+
+</head>
+
+<body>
+
+<header>
+    <h1>StudyTGT</h1>
+    <p>Smart Study For Students Wlee :p</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#produk">Produk</a>
+    <a href="#kontak">Kontak</a>
+</nav>
+
+<div class="container">
+
+    <div class="section" id="home">
+        <h2>Welcomeee StudyMatess!!!!</h2>
+        <p>Halo!
+Aku tahu kadang belajar itu terasa sangat berat, apalagi kalau materinya panjang dan bikin bingung.
+Karena itu aku bikin STUDYTGT supaya kamu bisa belajar lebih gampang, lebih cepat paham, dan nggak terlalu terbebani.
+Semaaangat yaa belajarnyaa, ada materi kelas 7, 8, dan 9 SMP di sinii!!</p>
+    </div>
+
+    <div class="section" id="produk">
+        <h2>Produk StudyyTGT</h2>
+
+        <div class="products">
+
+            <div class="card">
+                <h3>Matematika</h3>
+                <p>Modul lengkap + Latihan soal</p>
+                <p><b>Rp10.000</b></p>
+                <button onclick="beli('Matematika')">Beli</button>
+            </div>
+
+            <div class="card">
+                <h3>PPKn</h3>
+                <p>Rangkuman + latihan Soal</p>
+                <p><b>Rp8.000</b></p>
+                <button onclick="beli('PPKn')">Beli</button>
+            </div>
+
+            <div class="card">
+                <h3>IPS</h3>
+                <p>Penjelasan + Latihan</p>
+                <p><b>Rp8.000</b></p>
+                <button onclick="beli('IPS')">Beli</button>
+            </div>
+
+            <div class="card">
+                <h3>Bahasa Inggris</h3>
+                <p>Rangkuman + Latihan Soal</p>
+                <p><b>Rp8.000</b></p>
+                <button onclick="beli('Bahasa Inggris')">Beli</button>
+            </div>
+
+            <div class="card">
+                <h3>IPA</h3>
+                <p>Rangkuman + Latihan Soal</p>
+                <p><b>Rp10.000</b></p>
+                <button onclick="beli('IPA')">Beli</button>
+            </div>
+
+        </div>
+    </div>
+
+    <div class="section" id="kontak">
+        <h2>Kontak</h2>
+        <p>Hubungi kalauu ingin membeli yaaa, bukan karena kangen :DD</p>
+        <p><b>Nomor:</b> +62 882-9342-5894</p>
+    </div>
+
+</div>
+
+<footer>
+    <p>© 2026 STUDYTGT</p>
+</footer>
+
+<script>
+function beli(produk) {
+    let nomor = "6288293425894";
+    let pesan = "Halo, saya ingin membeli modulnya si kakaa keren " + produk + " dari STUDYTGT";
+    let url = "https://wa.me/" + 088293425894 + "?text=" + encodeURIComponent(pesan);
+    window.open(url, '_blank');
+}
+</script>
+
+</body>
+</html>
